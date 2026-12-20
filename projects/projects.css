@@ -184,8 +184,12 @@ footer .links a+a{margin-left:20px}
 .wide figcaption{margin-top:12px;font-size:14px;color:var(--muted)}
 .wide figcaption b{display:block;color:var(--ink);font-size:15px}
 @media (min-width:1000px){
-  .wshow{grid-template-columns:3fr 3fr;align-items:start}
-  .wshow .shots{grid-template-columns:repeat(3,1fr);gap:14px}
+  .wshow{display:flex;gap:14px;align-items:flex-start;container-type:inline-size}
+  .wshow .shots{display:contents}
+  .wshow figure{flex:none}
+  .wshow .wide{margin-right:14px}
+  .wshow img{width:auto;height:calc((100cqw - 75px) / 2.986)}
+  .wshow figcaption{width:0;min-width:100%}
 }
 .compare{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 @media (max-width:880px){.compare{grid-template-columns:1fr}}
