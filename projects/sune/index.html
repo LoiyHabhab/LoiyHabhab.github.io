@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sune — Loiy Habhab</title>
+<meta name="description" content="Sune: scan a scrambled Rubik’s cube with your camera, then follow a 3D solution one turn at a time. Runs entirely in the browser.">
+<meta property="og:title" content="Sune — Loiy Habhab">
+<meta property="og:description" content="Sune: scan a scrambled Rubik’s cube with your camera, then follow a 3D solution one turn at a time. Runs entirely in the browser.">
+<meta property="og:url" content="https://loiyhabhab.com/projects/sune/">
+<meta property="og:image" content="https://loiyhabhab.com/projects/sune/desktop.webp">
+<meta name="theme-color" content="#f7f5f0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f3d33'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' font-weight='600' fill='%23f7f5f0' text-anchor='middle'%3ELH%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/projects/projects.css?v=4">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+  <symbol id="i-in" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95v5.66H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></symbol>
+  <symbol id="i-dl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></symbol>
+</svg>
+<nav class="nav" aria-label="Primary">
+  <div class="wrap">
+    <a class="name" href="/">Loiy Habhab<i>.</i></a>
+    <ul>
+      <li class="opt"><a href="/#highlights">Highlights</a></li>
+      <li><a href="/#experience">Experience</a></li>
+      <li><a href="/projects/" class="on" aria-current="page">Projects</a></li>
+      <li class="opt"><a href="/#skills">Skills</a></li>
+      <li class="opt"><a href="/#education">Education</a></li>
+      <li class="opt"><a href="/#resume">Resume</a></li>
+      <li><a href="/#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+<main>
+  <div class="wrap"><p class="crumb"><a href="/projects/">← All projects</a></p></div>
+  <section class="detail-top">
+    <div class="wrap proj">
+      <div class="card reveal">
+        <div class="k">Project · 2026</div>
+        <h2 style="font-size:clamp(32px,4.4vw,46px);line-height:1.08">Sune: solve the cube in your hands</h2>
+        <p style="font-size:18px;max-width:720px">Turn a scrambled Rubik’s cube in front of your camera and Sune reads all six sides, then walks you through solving it on a 3D cube, one turn at a time. Start with an easy method and work up to CFOP, the method most speed solvers use. It has no server: scanning, solving and 3D all run in the browser, and it installs as an app that works offline.</p>
+        <div class="tags">
+          <span class="tag">React 19</span><span class="tag">TypeScript</span><span class="tag">Three.js</span><span class="tag">Computer vision</span><span class="tag">Web Workers</span><span class="tag">PWA</span><span class="tag">Vitest</span><span class="tag">GitHub Actions</span>
+        </div>
+        <p style="display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 0"><a class="btn solid" href="/sune/">Try it live</a><a class="btn line" href="https://github.com/LoiyHabhab/sune" target="_blank" rel="noopener">View the code</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="tint">
+    <div class="wrap">
+      <div class="title reveal"><div><div class="label">Sune</div><h2>What it does.</h2></div><p>Named after a well-known last-layer sequence. No cube nearby? You can play on screen.</p></div>
+      <div class="wshow">
+        <figure class="wide reveal"><img src="desktop.webp" width="1600" height="1000" loading="lazy" alt="Sune on desktop: a large 3D cube with an arrow showing the next turn, and the solution steps on the right"><figcaption><b>Solve</b>An arrow shows each turn. Pick an easy, fast or shortest solution.</figcaption></figure>
+        <div class="shots"><figure class="shot reveal"><img src="scan.webp" width="585" height="1266" loading="lazy" alt="Sune scanning a cube: nine stickers named on the camera view, with three sides done"><figcaption><b>Scan</b>Any order, any way up.</figcaption></figure><figure class="shot reveal"><img src="learn.webp" width="585" height="1266" loading="lazy" alt="Sune roadmap from a first solve to fast solving"><figcaption><b>Learn</b>A nine-level roadmap to speed.</figcaption></figure><figure class="shot reveal"><img src="timer.webp" width="585" height="1266" loading="lazy" alt="Sune timer with a scramble to follow"><figcaption><b>Timer</b>Scrambles and averages.</figcaption></figure></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="title reveal"><div><div class="label">The hard part</div><h2>Reading a real cube in bad light.</h2></div><p>Under a yellow lamp, white looks yellow and red looks orange. Testing with a real cube shaped every step.</p></div>
+      <div class="grid">
+        <div class="card feature s4 reveal"><div class="k">Color</div><h3>It works out the room light first, then names the colors.</h3><p>Sune estimates the color of the light from the stickers in view and removes it before deciding what each one is. If the full reading then makes exactly one real cube, it is accepted without any questions.</p></div>
+        <div class="card s2 reveal"><div class="k">Any way up</div><h3>No rotation rules.</h3><p>Only one way of turning the six sides usually makes a possible cube, so Sune finds it for you.</p></div>
+        <div class="card s2 reveal"><div class="k">Speed</div><h3>No stopping.</h3><p>Each side is saved as soon as a few video frames agree. Detection runs off the main thread, so the view stays smooth.</p></div>
+        <div class="card s2 reveal"><div class="k">Honesty</div><h3>It asks when unsure.</h3><p>If a reading cannot be a real cube, Sune shows the doubtful stickers instead of guessing.</p></div>
+        <div class="card s2 reveal"><div class="k">Privacy</div><h3>Pictures stay put.</h3><p>There is no server, so camera images never leave the device.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="tint">
+    <div class="wrap">
+      <div class="title reveal"><div><div class="label">How it was built</div><h2>Tested on thousands of cubes, then on a real one.</h2></div></div>
+      <div class="stack">
+        <div class="card reveal"><h3>Solving</h3><ul><li>Layer by layer, for a first solve</li><li>CFOP with a two-look last layer</li><li>Full CFOP with all 57 OLL and 21 PLL cases</li><li>A computer solution of about 20 turns</li></ul></div>
+        <div class="card reveal"><h3>Verification</h3><ul><li>500+ automated tests on every release</li><li>10,000+ random cubes solved without a failure</li><li>Simulated camera scans in daylight, lamp light and candle light</li><li>Fixes driven by recordings of real scans</li></ul></div>
+        <div class="card reveal"><h3>Stack</h3><ul><li>React 19, TypeScript and Vite</li><li>Three.js for the 3D cube</li><li>Web Workers for solving and scanning</li><li>GitHub Actions: test, build and deploy to GitHub Pages</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="next reveal"><a href="/projects/forge/"><small>Next project</small><b>Forge →</b></a><a href="/projects/wren/"><small>Next project</small><b>Wren →</b></a></div>
+      <p class="crumb" style="padding-top:28px"><a href="/projects/">← All projects</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> Loiy Habhab</span>
+    <span class="links"><a href="/">Home</a><a href="mailto:loiyhabhab@gmail.com">Email</a><a href="https://www.linkedin.com/in/loiy-habhab" target="_blank" rel="noopener">LinkedIn</a></span>
+  </div>
+</footer>
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+const els = document.querySelectorAll('.reveal');
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver((entries) => { entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -8% 0px' });
+  els.forEach(el => io.observe(el));
+} else { els.forEach(el => el.classList.add('in')); }
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "06cc4cf1919a4fb6a6268f2169154a4f"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
