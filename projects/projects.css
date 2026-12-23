@@ -243,6 +243,39 @@ footer .links a+a{margin-left:20px}
 .status i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#5ee0a0;margin-right:7px;vertical-align:1px;animation:livePulse 2s ease-in-out infinite}
 .status.wip i{background:var(--gold);animation:none}
 @keyframes livePulse{0%,100%{box-shadow:0 0 0 0 rgba(94,224,160,.7)}50%{box-shadow:0 0 0 6px rgba(94,224,160,0)}}
+/* overview on a computer: title on the left, every card on screen at once */
+@media (min-width:981px) and (hover:hover){
+  .ph{display:grid;grid-template-columns:minmax(270px,.55fr) 1.6fr;column-gap:48px;align-items:center;width:min(1480px,100vw - 64px);margin:auto}
+  .ph .wrap{width:auto;max-width:none;padding:0}
+  .ph>section{padding:28px 0!important;min-width:0}
+  .ph>section:nth-child(n+3){grid-column:1/-1}
+  .ph .ph-hero h1{font-size:clamp(40px,4.4vw,72px)}
+  .ph .ph-hero .lead{font-size:17px;margin:18px 0 0}
+  .ph .posters{height:clamp(440px,100vh - 118px,780px);grid-template-rows:1fr 1fr;gap:18px}
+  .ph .poster{aspect-ratio:auto;min-height:0;min-width:0;container-type:size}
+  .ph .pinfo{padding:22px}
+  .ph .pfacts{margin-top:12px}
+  .ph .pinfo .more{margin-top:10px;display:inline-block}
+  @container (max-height:440px){.ph .pfacts{display:none}}
+  @container (max-height:260px){.ph .pinfo{padding:16px 18px}.ph .pinfo h3{font-size:24px}.ph .pinfo p{font-size:14px;margin-top:6px;line-height:1.4}.ph .pinfo .k{margin-bottom:4px;font-size:11px}}
+}
+/* overview on a phone: short title, compact cards, so the first project is on screen straight away */
+@media (max-width:640px){
+  .ph .ph-hero{padding:32px 0 24px}
+  .ph .ph-hero .label{margin-bottom:10px}
+  .ph .ph-hero h1{font-size:clamp(38px,11.4vw,48px)}
+  .ph .ph-hero .lead{font-size:16px;line-height:1.5;margin:12px 0 0}
+  .ph>section{padding-bottom:48px}
+  .ph .posters{gap:18px}
+  .ph .poster>.pcov,.ph .poster:hover>.pcov{aspect-ratio:16/10}
+  .ph .pinfo{padding:18px 20px 20px}
+  .ph .pinfo .k{font-size:11.5px;margin-bottom:5px}
+  .ph .pinfo h3{font-size:28px}
+  .ph .pinfo p{font-size:15.5px;line-height:1.5;margin-top:8px}
+  .ph .pfacts{display:none}
+  .ph .pinfo .more{display:inline-block;margin-top:12px;font-weight:600}
+  .ph .cv-sune .chip{translate:-84px 26px}
+}
 /* illustrated covers */
 .cover{position:relative;overflow:hidden;container-type:inline-size;isolation:isolate;width:100%;height:100%}
 .cover>svg{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:-1}
