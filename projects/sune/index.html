@@ -44,7 +44,7 @@
       <div class="card reveal">
         <div class="k">Project · 2026</div>
         <h2 style="font-size:clamp(32px,4.4vw,46px);line-height:1.08">Sune: solve the cube in your hands</h2>
-        <p style="font-size:18px;max-width:720px">Turn a scrambled Rubik’s cube in front of your camera and Sune reads all six sides, then walks you through solving it on a 3D cube, one turn at a time. Start with an easy method and work up to CFOP, the method most speed solvers use. It has no server: scanning, solving and 3D all run in the browser, and it installs as an app that works offline.</p>
+        <p style="font-size:18px;max-width:720px">Turn a scrambled Rubik’s cube in front of your camera and Sune reads all six sides, then walks you through solving it on a 3D cube, one turn at a time. Start with an easy method and work up to CFOP, the method most speed solvers use, with 28 challenges to practice on along the way. It has no server: scanning, solving and 3D all run in the browser, and it installs as an app that works offline.</p>
         <div class="tags">
           <span class="tag">React 19</span><span class="tag">TypeScript</span><span class="tag">Three.js</span><span class="tag">Computer vision</span><span class="tag">Web Workers</span><span class="tag">PWA</span><span class="tag">Vitest</span><span class="tag">GitHub Actions</span>
         </div>
@@ -58,7 +58,7 @@
       <div class="title reveal"><div><div class="label">Sune</div><h2>What it does.</h2></div><p>Named after a well-known last-layer sequence. No cube nearby? You can play on screen.</p></div>
       <div class="wshow">
         <figure class="wide reveal"><img src="desktop.webp" width="1600" height="1000" loading="lazy" alt="Sune on desktop: a large 3D cube with an arrow showing the next turn, and the solution steps on the right"><figcaption><b>Solve</b>An arrow shows each turn. Pick an easy, fast or shortest solution.</figcaption></figure>
-        <div class="shots"><figure class="shot reveal"><img src="scan.webp" width="585" height="1266" loading="lazy" alt="Sune scanning a cube: nine stickers named on the camera view, with three sides done"><figcaption><b>Scan</b>Any order, any way up.</figcaption></figure><figure class="shot reveal"><img src="learn.webp" width="585" height="1266" loading="lazy" alt="Sune roadmap from a first solve to fast solving"><figcaption><b>Learn</b>A nine-level roadmap to speed.</figcaption></figure><figure class="shot reveal"><img src="timer.webp" width="585" height="1266" loading="lazy" alt="Sune timer with a scramble to follow"><figcaption><b>Timer</b>Scrambles and averages.</figcaption></figure></div>
+        <div class="shots"><figure class="shot reveal"><img src="scan.webp" width="585" height="1266" loading="lazy" alt="Sune scanning a cube: nine stickers named on the camera view, with three sides done"><figcaption><b>Scan</b>Any order, any way up.</figcaption></figure><figure class="shot reveal"><img src="learn.webp" width="585" height="1266" loading="lazy" alt="Sune roadmap from a first solve to fast solving"><figcaption><b>Learn</b>A nine-level roadmap to speed.</figcaption></figure><figure class="shot reveal"><img src="challenges.webp" width="585" height="1266" loading="lazy" alt="Sune challenges: a grid of cube patterns to make, each with up to three stars"><figcaption><b>Challenges</b>Patterns, quick solves and stars.</figcaption></figure></div>
       </div>
     </div>
   </section>
@@ -72,6 +72,17 @@
         <div class="card s2 reveal"><div class="k">Speed</div><h3>No stopping.</h3><p>Each side is saved as soon as a few video frames agree. Detection runs off the main thread, so the view stays smooth.</p></div>
         <div class="card s2 reveal"><div class="k">Honesty</div><h3>It asks when unsure.</h3><p>If a reading cannot be a real cube, Sune shows the doubtful stickers instead of guessing.</p></div>
         <div class="card s2 reveal"><div class="k">Privacy</div><h3>Pictures stay put.</h3><p>There is no server, so camera images never leave the device.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="title reveal"><div><div class="label">Challenges</div><h2>28 reasons to pick it up again.</h2></div><p>Most earn up to three stars: finish, use few turns, then do it quickly.</p></div>
+      <div class="grid">
+        <div class="card s2 reveal"><div class="k">Quick solves</div><h3>A few turns away.</h3><p>Cubes that start one to six turns from solved. Find the way back.</p></div>
+        <div class="card s2 reveal"><div class="k">Patterns</div><h3>Make the picture.</h3><p>Nine patterns, from a checkerboard to a cube in a cube. Sune can show every turn, so they work on a real cube too.</p></div>
+        <div class="card s2 reveal"><div class="k">Practice</div><h3>Skills and speed.</h3><p>Drill one part of a solve, or beat times from five minutes down to 20 seconds with the built-in timer.</p></div>
       </div>
     </div>
   </section>
