@@ -252,6 +252,8 @@ footer .links a+a{margin-left:20px}
   .ph .ph-hero h1{font-size:clamp(40px,4.4vw,72px)}
   .ph .ph-hero .lead{font-size:17px;margin:18px 0 0}
   .ph .posters{height:clamp(440px,100vh - 118px,780px);grid-template-rows:1fr 1fr;gap:18px}
+  .ph .posters{grid-template-columns:repeat(6,1fr)}
+  .ph .poster{grid-column:span 2}.ph .poster:nth-child(-n+2){grid-column:span 3}
   .ph .poster{aspect-ratio:auto;min-height:0;min-width:0;container-type:size}
   .ph .pinfo{padding:22px}
   .ph .pfacts{margin-top:12px}
@@ -259,6 +261,7 @@ footer .links a+a{margin-left:20px}
   @container (max-height:440px){.ph .pfacts{display:none}}
   @container (max-height:260px){.ph .pinfo{padding:16px 18px}.ph .pinfo h3{font-size:24px}.ph .pinfo p{font-size:14px;margin-top:6px;line-height:1.4}.ph .pinfo .k{margin-bottom:4px;font-size:11px}}
 }
+@media (min-width:981px) and (hover:none){.posters .poster:first-child:nth-last-child(odd){grid-column:1/-1}.posters .poster:first-child:nth-last-child(odd)>.pcov{aspect-ratio:16/8.4}}
 /* overview on a phone: short title, compact cards, so the first project is on screen straight away */
 @media (max-width:640px){
   .ph .ph-hero{padding:32px 0 24px}
@@ -314,6 +317,14 @@ footer .links a+a{margin-left:20px}
 @keyframes sunBeam{0%,8%{transform:translateY(0);opacity:1}42%{transform:translateY(313px);opacity:1}47%,91%{transform:translateY(313px);opacity:0}92%{opacity:1;transform:translateY(313px)}100%{transform:translateY(0);opacity:1}}
 @keyframes sunPop{0%,42%{transform:scale(1)}48%{transform:scale(1.07)}56%,100%{transform:scale(1)}}
 @keyframes sunBit{0%,42%{transform:scale(0)}52%{transform:scale(1.25) rotate(50deg)}60%,82%{transform:scale(1) rotate(80deg)}92%,100%{transform:scale(0) rotate(120deg)}}
+/* travel memories: night sweeps across the globe and the visited countries light up */
+.cv-trips .wipe{animation:tripWipe 11s cubic-bezier(.5,.05,.4,1) infinite}
+.cv-trips .edge{filter:drop-shadow(0 0 7px #ffb83d)}
+.cv-trips .chip{animation:floaty 5s ease-in-out infinite;filter:drop-shadow(0 6px 8px rgba(4,16,44,.4))}
+.cv-trips .star{animation:twinkle 3.2s ease-in-out infinite}
+.cv-trips .route{animation:tripRoute 1.4s linear infinite}
+@keyframes tripWipe{0%,14%{transform:translateX(0)}38%,58%{transform:translateX(-720px)}84%,100%{transform:translateX(0)}}
+@keyframes tripRoute{to{stroke-dashoffset:-14}}
 /* fireworks */
 .cv-fw .hook strong em{font-style:italic;color:#ffd27a}
 .cv-fw .burst{transform-box:fill-box;transform-origin:center;animation:burst 3.6s cubic-bezier(.15,.7,.3,1) infinite}
