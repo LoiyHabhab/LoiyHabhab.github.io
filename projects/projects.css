@@ -253,7 +253,7 @@ footer .links a+a{margin-left:20px}
   .ph .ph-hero .lead{font-size:17px;margin:18px 0 0}
   .ph .posters{height:clamp(440px,100vh - 118px,780px);grid-template-rows:1fr 1fr;gap:18px}
   .ph .posters{grid-template-columns:repeat(6,1fr)}
-  .ph .poster{grid-column:span 2}.ph .poster:nth-child(-n+2){grid-column:span 3}
+  .ph .poster{grid-column:span 2}.ph .poster:first-child:nth-last-child(5),.ph .poster:nth-child(2):nth-last-child(4){grid-column:span 3}
   .ph .poster{aspect-ratio:auto;min-height:0;min-width:0;container-type:size}
   .ph .pinfo{padding:22px}
   .ph .pfacts{margin-top:12px}
@@ -325,6 +325,19 @@ footer .links a+a{margin-left:20px}
 .cv-trips .route{animation:tripRoute 1.4s linear infinite}
 @keyframes tripWipe{0%,14%{transform:translateX(0)}38%,58%{transform:translateX(-720px)}84%,100%{transform:translateX(0)}}
 @keyframes tripRoute{to{stroke-dashoffset:-14}}
+/* two nails: one nail is yanked out, the picture drops, and time stops halfway down */
+.cv-nails .rays{transform-origin:650.7px 78px;animation:sunRays 90s linear infinite}
+.cv-nails .chip{animation:floaty 5s ease-in-out infinite}
+.cv-nails .film{transform:translateX(-2200px);animation:nailFilm 7s step-end -1.2s infinite}
+.cv-nails .sway{transform-origin:529px 78px;animation:nailSway 7s linear -1.2s infinite}
+.cv-nails .pin{opacity:0;animation:nailPin 7s step-end -1.2s infinite}
+.cv-nails .pop{transform-origin:650.7px 78px;animation:nailPop 7s linear -1.2s infinite}
+.cv-nails .fly{transform-origin:650.7px 78px;animation:nailFly 7s linear -1.2s infinite}
+@keyframes nailFilm{0%{transform:translateX(0)}30%{transform:translateX(-440px)}30.7%{transform:translateX(-880px)}31.4%{transform:translateX(-1320px)}32.1%{transform:translateX(-1760px)}32.8%{transform:translateX(-2200px)}80%{transform:translateX(-2640px)}80.9%{transform:translateX(-3080px)}81.8%{transform:translateX(-3520px)}82.7%{transform:translateX(-3960px)}83.6%{transform:translateX(-4400px)}84.5%{transform:translateX(-4840px)}91%,100%{transform:translateX(0)}}
+@keyframes nailSway{0%,30%{transform:none;opacity:1}33%{transform:none}80%{transform:translateY(9px) rotate(1.6deg)}84.5%{transform:translateY(9px) rotate(1.6deg);opacity:1}84.6%,91%{transform:translateY(-14px);opacity:0}96%,100%{transform:none;opacity:1}}
+@keyframes nailPin{0%{opacity:1}29.4%{opacity:0}92%,100%{opacity:1}}
+@keyframes nailPop{0%,29%{transform:scale(0)}31.5%{transform:scale(1.25)}34%{transform:scale(1)}80%{transform:scale(.94) rotate(14deg)}84%,100%{transform:scale(0) rotate(20deg)}}
+@keyframes nailFly{0%,29.4%{transform:scale(0);opacity:0}29.5%{transform:scale(.12);opacity:1}33%{transform:scale(1.08) rotate(-4deg)}36%{transform:scale(1)}80%{transform:translate(5px,-5px) scale(1.05) rotate(3deg);opacity:1}84%,100%{transform:translate(240px,-120px) scale(1.7) rotate(10deg);opacity:0}}
 /* fireworks */
 .cv-fw .hook strong em{font-style:italic;color:#ffd27a}
 .cv-fw .burst{transform-box:fill-box;transform-origin:center;animation:burst 3.6s cubic-bezier(.15,.7,.3,1) infinite}
